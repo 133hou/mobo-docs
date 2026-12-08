@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mobo — Privacy Policy & Support | 隐私政策与技术支持</title>
+  <meta name="description" content="Mobo (AM5 Motherboard Filter & PCIe Lane Inspector) official Privacy Policy and Support page." />
+  <style>
+    :root {
+      --canvas: #0B0C0A;
+      --tile: #151713;
+      --tile-raised: #1D201A;
+      --hairline: #2A2E25;
+      --lime: #C8F542;
+      --on-lime: #0B0C0A;
+      --text: #EDEFE6;
+      --text-child: rgba(237, 239, 230, 0.84);
+      --secondary: #7E8574;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--canvas);
+      background-image: radial-gradient(circle at 88% 4%, rgba(200, 245, 66, 0.14), transparent 42%);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      padding: 32px 16px 64px;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding-bottom: 8px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-mark {
+      width: 42px;
+      height: 42px;
+      border-radius: 11px;
+      background: var(--lime);
+      color: var(--on-lime);
+      display: grid;
+      place-items: center;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-weight: 800;
+      font-size: 18px;
+    }
+
+    .brand-title {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.2px;
+    }
+
+    .brand-sub {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      color: var(--secondary);
+    }
+
+    .nav-pills {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 7px 14px;
+      border-radius: 9999px;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid var(--hairline);
+      background: var(--tile);
+      color: var(--text);
+    }
+
+    .pill.primary {
+      background: var(--lime);
+      color: var(--on-lime);
+      border-color: var(--lime);
+    }
+
+    .card {
+      background: var(--tile);
+      border: 1px solid var(--hairline);
+      border-radius: 22px;
+      padding: 22px;
+    }
+
+    .eyebrow {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      color: var(--secondary);
+      margin-bottom: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .eyebrow .live {
+      color: var(--lime);
+    }
+
+    h1 {
+      font-size: 26px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-size: 19px;
+      font-weight: 700;
+      margin-bottom: 12px;
+      color: var(--text);
+    }
+
+    h3 {
+      font-size: 15px;
+      font-weight: 600;
+      margin-top: 16px;
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+
+    p, li {
+      font-size: 14.5px;
+      color: var(--text-child);
+    }
+
+    ul {
+      padding-left: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-top: 6px;
+    }
+
+    .highlight-box {
+      background: var(--tile-raised);
+      border: 1px solid var(--hairline);
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin-top: 12px;
+    }
+
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      color: var(--lime);
+      font-size: 14px;
+    }
+
+    footer {
+      text-align: center;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      color: var(--secondary);
+      margin-top: 12px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="brand">
+        <div class="brand-mark">M</div>
+        <div>
+          <div class="brand-title">Mobo</div>
+          <div class="brand-sub">ai.llab.mobo · AM5 Motherboard &amp; PCIe Inspector</div>
+        </div>
+      </div>
+      <nav class="nav-pills">
+        <a class="pill" href="#support">Support / 技术支持</a>
+        <a class="pill primary" href="#privacy">Privacy / 隐私政策</a>
+      </nav>
+    </header>
+
+    <!-- Support Section -->
+    <section id="support" class="card">
+      <div class="eyebrow">
+        <span>SUPPORT &amp; CONTACT / 技术支持</span>
+        <span class="live">● offline-first</span>
+      </div>
+      <h1>Mobo 技术支持 · Support</h1>
+      <p>
+        Mobo 是一款纯本地离线运行的 AM5 主板选型与 PCIe / M.2 通道透视工具。如果您在使用过程中遇到数据勘误、通道拓扑疑问或购买恢复问题，欢迎随时通过邮件联系我们。
+      </p>
+      <p style="margin-top: 8px;">
+        Mobo is an offline-first AM5 motherboard filter and PCIe / M.2 lane inspector for iOS. If you have questions, feedback, or need assistance with your purchase, please reach out anytime.
+      </p>
+
+      <div class="highlight-box contact-row">
+        <div>
+          <div style="font-size: 12px; color: var(--secondary);">Contact Email / 联系邮箱</div>
+          <div class="mono">mew7770@outlook.com</div>
+        </div>
+        <a class="pill primary" href="mailto:mew7770@outlook.com?subject=Mobo%20App%20Support">发送邮件 · Email Support</a>
+      </div>
+
+      <h3>常见问题 / FAQ</h3>
+      <ul>
+        <li><strong>如何恢复已购买的 Mobo Pro？</strong> — 在应用内点击「对比」或右上角菜单进入 Pro 页面，点击底部的「恢复已购项目」（Restore Purchases），使用原 Apple ID 登录即可恢复永久买断权益。</li>
+        <li><strong>需要联网才能查询主板吗？</strong> — 不需要。全部 504 款 AM5 主板规格与通道规则均内置在本地，断网环境下也可完整使用。</li>
+        <li><strong>How do I restore Mobo Pro?</strong> — Open the Pro sheet inside Mobo and tap <em>Restore Purchases</em> while signed in with the Apple ID used for the original one-time purchase.</li>
+      </ul>
+    </section>
+
+    <!-- Privacy Policy Section -->
+    <section id="privacy" class="card">
+      <div class="eyebrow">
+        <span>PRIVACY POLICY / 隐私政策</span>
+        <span>Effective: 2026-12-08</span>
+      </div>
+      <h2>隐私政策（简体中文）</h2>
+      <p>我们高度重视您的隐私。Mobo 设计为纯本地离线工具，遵循以下原则：</p>
+      <ul>
+        <li><strong>不收集个人数据</strong>：Mobo 不要求注册账号，不收集、不存储、不上传您的姓名、邮箱、位置、设备标识符或任何使用行为数据。</li>
+        <li><strong>无第三方追踪与广告</strong>：本应用未集成任何第三方统计分析 SDK、广告 SDK 或跨应用追踪框架。</li>
+        <li><strong>本地偏好存储</strong>：您的收藏主板列表、界面语言设置与 Pro 解锁状态仅保存在您设备本地的系统 <code>UserDefaults</code> 中，不会同步至我们的服务器。</li>
+        <li><strong>应用内购买（StoreKit）</strong>：Mobo Pro 为一次性买断制非消耗型内购项目，所有支付与订单验证均由 Apple App Store 安全处理，我们不会接触您的任何银行卡或账单信息。</li>
+        <li><strong>相册写入权限（仅用户主动触发）</strong>：当您在拓扑图或对比页面点击分享并选择「存储图像」时，系统会请求「仅添加照片」权限，用于将您导出的规格长图保存至相册；本应用不会读取或扫描您相册中的任何已有照片。</li>
+      </ul>
+
+      <h2 style="margin-top: 26px;">Privacy Policy (English)</h2>
+      <p>Your privacy matters. Mobo is built as an offline utility with zero data collection:</p>
+      <ul>
+        <li><strong>No Personal Data Collected</strong>: Mobo does not require an account and does not collect, transmit, or store any personal information, identifiers, or usage analytics.</li>
+        <li><strong>No Tracking or Third-Party SDKs</strong>: Mobo contains no ads, no third-party analytics, and no tracking mechanisms.</li>
+        <li><strong>On-Device Storage Only</strong>: Bookmarked motherboards, language preferences, and Pro unlock state are stored locally on your device via standard iOS <code>UserDefaults</code>.</li>
+        <li><strong>In-App Purchases</strong>: Mobo Pro is a one-time non-consumable purchase processed entirely by Apple App Store via StoreKit. We never receive or store your payment details.</li>
+        <li><strong>Photos Access (Add-Only)</strong>: If you tap Share and choose to save an exported topology or comparison image, iOS requests add-only access to save that image to your Photo Library. Mobo never reads existing photos.</li>
+      </ul>
+
+      <div class="highlight-box">
+        <p style="font-size: 13px; color: var(--secondary);">
+          <strong>Hardware Reference Disclaimer / 免责声明：</strong>
+          Motherboard specifications and PCIe/M.2 lane-sharing maps are compiled from public documentation for reference only. Please verify final compatibility with the official manufacturer manual before purchasing or building. Mobo is an independent app and is not affiliated with AMD or any motherboard manufacturer.
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      Mobo · Contact: mew7770@outlook.com · Updated 2026-12-08
+    </footer>
+  </main>
+</body>
+</html>
